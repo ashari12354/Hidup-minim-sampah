@@ -383,7 +383,7 @@ export function N8nChatWidget() {
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
-        aria-label={isOpen ? 'Tutup asisten chat' : `Buka chat ${webhookDisplayName}`}
+        aria-label={isOpen ? 'Tutup asisten chat' : 'Tanya Asisten'}
         className="inline-flex items-center gap-2.5 px-4 py-3 min-h-[44px] rounded-lg bg-[#1B4332] text-[#F7F8F5] text-sm font-medium shadow-lg hover:bg-[#133124] transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B4332]"
       >
         {isOpen ? (
@@ -394,7 +394,7 @@ export function N8nChatWidget() {
         ) : (
           <>
             <MessageSquare className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>{webhookDisplayName}</span>
+            <span>Tanya Asisten</span>
           </>
         )}
       </button>
