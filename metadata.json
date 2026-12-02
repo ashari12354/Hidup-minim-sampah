@@ -1,0 +1,6 @@
+{
+  "name": "Niskala Bumi",
+  "description": "Kampanye hidup minim sampah, edukasi keberlanjutan, dan katalog produk ramah lingkungan karya perajin lokal Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
